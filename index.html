@@ -1,851 +1,847 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Zao Barrez-Girardot — Portfolio</title>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Zao Barrez-Girardot — Portfolio</title>
 
-  <!-- Google Search Console -->
-  <meta name="google-site-verification" content="ZqfNFrBjRgaovwmQ5GyZIHhAcSiNfPXscE1nCoo54jo"/>
+<!-- Google Search Console -->
+<meta name="google-site-verification" content="ZqfNFrBjRgaovwmQ5GyZIHhAcSiNfPXscE1nCoo54jo"/>
 
-  <!-- SEO -->
-  <meta name="description" content="Portfolio de Zao Barrez-Girardot — Conseiller vendeur en CDI aux Gentlemen du Jeu, BTS MCO à Sup de Vente Paris, fondateur du Donjon de la Guilde."/>
-  <meta name="keywords" content="Zao Barrez-Girardot, portfolio, BTS MCO, conseiller vendeur, CDI, Les Gentlemen du Jeu, Le Donjon de la Guilde, jeux de société, Bagnolet"/>
-  <meta name="author" content="Zao Barrez-Girardot"/>
-  <meta name="robots" content="index, follow"/>
-  <link rel="canonical" href="https://zaobarrezgirardot.com"/>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎲</text></svg>"/>
+<!-- SEO -->
+<meta name="description" content="Portfolio de Zao Barrez-Girardot — Conseiller vendeur en CDI aux Gentlemen du Jeu, BTS MCO à Sup de Vente Paris, fondateur du Donjon de la Guilde."/>
+<meta name="keywords" content="Zao Barrez-Girardot, portfolio, BTS MCO, conseiller vendeur, CDI, Les Gentlemen du Jeu, Le Donjon de la Guilde, jeux de société, Bagnolet"/>
+<meta name="author" content="Zao Barrez-Girardot"/>
+<meta name="robots" content="index, follow"/>
+<meta name="theme-color" content="#fbfbfa"/>
+<link rel="canonical" href="https://zaobarrezgirardot.com"/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎲</text></svg>"/>
 
-  <!-- Open Graph (aperçu sur LinkedIn, réseaux…) -->
-  <meta property="og:title" content="Zao Barrez-Girardot — Portfolio"/>
-  <meta property="og:description" content="Conseiller vendeur en CDI · BTS MCO · Fondateur du Donjon de la Guilde"/>
-  <meta property="og:type" content="website"/>
-  <meta property="og:url" content="https://zaobarrezgirardot.com"/>
-  <meta property="og:locale" content="fr_FR"/>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"/>
-  <style>
-    :root {
-      --bg:       #eef0f4;
-      --surface:  #ffffff;
-      --border:   #e2e6ec;
-      --border2:  #c8cfd9;
-      --text:     #0f1623;
-      --muted:    #64748b;
-      --sub:      #94a3b8;
-      --accent:   #2563eb;
-      --accent-s: #eff4ff;
-      --accent-b: #bfdbfe;
-      --green:    #16a34a;
-      --green-s:  #dcfce7;
-      --green-b:  #86efac;
-      --amber:    #b45309;
-      --amber-s:  #fef3c7;
-      --amber-b:  #fcd34d;
-      --tag:      #f1f5f9;
-      --r:        18px;
-      --rs:       10px;
-      --sh:       0 1px 3px rgba(0,0,0,.05), 0 6px 20px rgba(0,0,0,.07);
-      --sh-h:     0 8px 32px rgba(37,99,235,.15);
-    }
+<!-- Open Graph (aperçu sur LinkedIn, réseaux…) -->
+<meta property="og:title" content="Zao Barrez-Girardot — Portfolio"/>
+<meta property="og:description" content="Conseiller vendeur en CDI · BTS MCO · Fondateur du Donjon de la Guilde"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://zaobarrezgirardot.com"/>
+<meta property="og:locale" content="fr_FR"/>
 
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
 
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 15px;
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
+<style>
+/* ───────── Tokens ───────── */
+:root {
+  --bg:        #f7f8fb;
+  --surface:   #ffffff;
+  --ink:       #0b0f19;
+  --text:      #1f2937;
+  --muted:     #667085;
+  --faint:     #98a2b3;
+  --line:      #e6e8ef;
+  --line-2:    #d3d7e2;
+  --accent:    #2f4bff;
+  --accent-ink:#1d34d6;
+  --accent-bg: #eef1ff;
+  --violet:    #7c3aed;
+  --violet-bg: #f3edff;
+  --ok:        #15803d;
+  --ok-bg:     #ecfdf3;
+  --ok-line:   #a6f4c5;
+  --amber:     #b45309;
+  --amber-bg:  #fff4e0;
+  --rose:      #be185d;
+  --rose-bg:   #ffedf5;
+  --grad:      linear-gradient(135deg, #2f4bff 0%, #7c3aed 100%);
+  --r:         12px;
+  --r-lg:      28px;
+  --maxw:      1080px;
+  --face-x:    50%;   /* centre du visage dans photo.jpg */
+  --face-y:    14%;
+  --face-zoom: 1.15;  /* 1 = photo entière, plus grand = plus rapproché */
+  --ease:      cubic-bezier(.2,.7,.2,1);
+  --shadow:    0 1px 2px rgba(11,15,25,.04), 0 14px 32px -22px rgba(11,15,25,.25);
+  --shadow-h:  0 1px 2px rgba(11,15,25,.05), 0 22px 44px -22px rgba(47,75,255,.35);
+}
 
-    a { color: inherit; text-decoration: none; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
+body {
+  position: relative;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+/* halo coloré + grille de points en haut de page */
+body::before {
+  content: ''; position: absolute; inset: 0 0 auto 0; height: 980px; z-index: -2; pointer-events: none;
+  background:
+    radial-gradient(760px 460px at 88% -6%, rgba(124,58,237,.16), transparent 62%),
+    radial-gradient(720px 480px at -4% 4%, rgba(47,75,255,.14), transparent 62%),
+    radial-gradient(520px 360px at 55% 38%, rgba(34,197,94,.07), transparent 65%);
+}
+body::after {
+  content: ''; position: absolute; inset: 0 0 auto 0; height: 760px; z-index: -1; pointer-events: none;
+  background-image: radial-gradient(rgba(11,15,25,.10) 1px, transparent 1.2px);
+  background-size: 26px 26px;
+  -webkit-mask-image: linear-gradient(#000 0%, transparent 85%);
+          mask-image: linear-gradient(#000 0%, transparent 85%);
+}
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 
-    /* ── BG DÉCOR ── */
-    body::before {
-      content: '';
-      position: fixed;
-      inset: 0;
-      background:
-        radial-gradient(ellipse 70% 50% at 10% 0%, rgba(37,99,235,.07) 0%, transparent 60%),
-        radial-gradient(ellipse 50% 60% at 90% 100%, rgba(22,163,74,.06) 0%, transparent 55%);
-      pointer-events: none;
-      z-index: 0;
-    }
+.wrap { width: min(100% - 3rem, var(--maxw)); margin-inline: auto; }
+.skip {
+  position: absolute; left: 1rem; top: -4rem; z-index: 100;
+  background: var(--ink); color: #fff; padding: .6rem 1rem; border-radius: 8px; font-size: .9rem;
+}
+.skip:focus { top: 1rem; }
 
-    /* ── DOTS PATTERN ── */
-    body::after {
-      content: '';
-      position: fixed;
-      inset: 0;
-      background-image: radial-gradient(circle, rgba(37,99,235,.08) 1px, transparent 1px);
-      background-size: 28px 28px;
-      pointer-events: none;
-      z-index: 0;
-    }
+/* ───────── Boutons ───────── */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .55rem;
+  min-height: 46px; padding: 0 1.25rem;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background: var(--surface); color: var(--ink);
+  font: 600 .92rem/1 'Inter', sans-serif;
+  cursor: pointer; white-space: nowrap;
+  transition: transform .2s var(--ease), background .2s, border-color .2s, color .2s, box-shadow .2s;
+}
+.btn svg { width: 17px; height: 17px; flex-shrink: 0; }
+.btn .arrow { width: 15px; height: 15px; transition: transform .2s var(--ease); opacity: .7; }
+.btn:hover { border-color: var(--ink); transform: translateY(-1px); box-shadow: 0 10px 22px -14px rgba(11,15,25,.4); }
+.btn:hover .arrow { transform: translate(2px, -2px); opacity: 1; }
+.btn:active { transform: translateY(0); }
+.btn-primary {
+  background: var(--grad); border-color: transparent; color: #fff;
+  box-shadow: 0 10px 24px -10px rgba(79,70,229,.65);
+}
+.btn-primary:hover { border-color: transparent; filter: brightness(1.08); box-shadow: 0 14px 30px -10px rgba(79,70,229,.75); }
+.btn-sm { min-height: 38px; padding: 0 1rem; font-size: .85rem; }
 
-    .wrap {
-      max-width: 1020px;
-      margin: 0 auto;
-      padding: 2.8rem 1.5rem 5rem;
-      position: relative;
-      z-index: 1;
-    }
+/* ───────── Header ───────── */
+.top {
+  position: sticky; top: 0; z-index: 50;
+  background: color-mix(in srgb, var(--bg) 70%, transparent);
+  backdrop-filter: saturate(1.5) blur(16px);
+  -webkit-backdrop-filter: saturate(1.5) blur(16px);
+  border-bottom: 1px solid transparent;
+  transition: border-color .25s, background .25s;
+}
+.top.scrolled { border-bottom-color: var(--line); background: color-mix(in srgb, var(--bg) 86%, transparent); }
+.top-in { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 1rem; }
+.brand { display: flex; align-items: center; gap: .7rem; font-weight: 700; letter-spacing: -.01em; color: var(--ink); }
+.brand-mark {
+  width: 36px; height: 36px; border-radius: 11px; background: var(--grad); color: #fff;
+  display: grid; place-items: center; font-size: .8rem; font-weight: 700; letter-spacing: .02em;
+  box-shadow: 0 8px 18px -8px rgba(79,70,229,.7);
+}
+.nav { display: flex; align-items: center; gap: .3rem; }
+.nav a:not(.btn) {
+  padding: .45rem .8rem; border-radius: 999px; font-size: .9rem; font-weight: 500; color: var(--muted);
+  transition: color .2s, background .2s;
+}
+.nav a:not(.btn):hover { color: var(--ink); background: rgba(47,75,255,.08); }
+.nav .btn { margin-left: .6rem; }
 
-    /* ── HERO ── */
-    .hero {
-      background: var(--surface);
-      border-radius: var(--r);
-      border: 1px solid var(--border);
-      box-shadow: var(--sh);
-      padding: 2.8rem 3rem;
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 2.4rem;
-      align-items: center;
-      margin-bottom: 1.6rem;
-      opacity: 0;
-      animation: up .55s .05s ease forwards;
-      position: relative;
-      overflow: hidden;
-    }
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--accent), #7c3aed, var(--green));
-      border-radius: var(--r) var(--r) 0 0;
-    }
-    @media (max-width: 580px) {
-      .hero { grid-template-columns: 1fr; padding: 2rem; gap: 1.6rem; text-align: center; }
-      .av { margin: 0 auto; }
-      .pills { justify-content: center; }
-      .hero-bio { margin-left: auto; margin-right: auto; }
-    }
+/* ───────── Hero ───────── */
+.hero {
+  display: grid; grid-template-columns: 1.2fr .8fr; gap: clamp(2rem, 6vw, 5rem);
+  align-items: center; padding: clamp(2.5rem, 6vw, 4.5rem) 0 clamp(2.5rem, 5vw, 3.5rem);
+}
+.status {
+  display: inline-flex; align-items: center; gap: .55rem;
+  padding: .4rem .9rem .4rem .75rem; border-radius: 999px;
+  background: rgba(255,255,255,.8); border: 1px solid var(--ok-line);
+  color: var(--ok); font-size: .82rem; font-weight: 600; margin-bottom: 1.5rem;
+  box-shadow: 0 8px 20px -14px rgba(21,128,61,.6);
+}
+.status .dot { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 0 rgba(34,197,94,.5); animation: pulse 2.4s infinite; }
+@keyframes pulse { 70% { box-shadow: 0 0 0 7px rgba(34,197,94,0); } 100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); } }
+h1 {
+  font-size: clamp(2.5rem, 5.4vw, 4.3rem); line-height: 1.02; letter-spacing: -.045em;
+  font-weight: 700; color: var(--ink); margin-bottom: 1.1rem;
+}
+h1 span { display: block; white-space: nowrap; }
+h1 .first { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; width: fit-content; padding-bottom: .05em; }
+.role { font-size: 1.12rem; font-weight: 500; color: var(--ink); margin-bottom: 1rem; }
+.bio { color: var(--muted); font-size: 1.05rem; max-width: 34em; margin-bottom: 2rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-bottom: 1.8rem; }
+.facts { display: flex; flex-wrap: wrap; gap: .4rem .6rem; font-size: .85rem; color: var(--muted); }
+.facts li {
+  display: inline-flex; align-items: center; gap: .45rem; padding: .3rem .75rem;
+  border-radius: 999px; background: rgba(255,255,255,.75); border: 1px solid var(--line);
+}
+.facts svg { width: 14px; height: 14px; color: var(--accent); }
 
-    /* ── AVATAR ── */
-    .av {
-      position: relative;
-      width: 108px; height: 108px; flex-shrink: 0;
-      cursor: pointer;
-    }
-    .av img, .av-ph {
-      width: 108px; height: 108px;
-      border-radius: 50%;
-      object-fit: cover;
-      display: block;
-      border: 3px solid var(--border2);
-      background: var(--bg);
-      transition: transform .3s ease, box-shadow .3s ease;
-    }
-    .av:hover img, .av:hover .av-ph {
-      transform: scale(1.08);
-      box-shadow: 0 8px 28px rgba(37,99,235,.22);
-    }
-    .av-ph {
-      display: flex; align-items: center; justify-content: center;
-      font-size: 2.4rem;
-    }
-    .av-dot {
-      position: absolute; bottom: 5px; right: 5px;
-      width: 14px; height: 14px;
-      background: #22c55e;
-      border-radius: 50%;
-      border: 2.5px solid #fff;
-      box-shadow: 0 0 0 2px rgba(34,197,94,.3);
-    }
+.portrait { justify-self: end; width: min(100%, 360px); position: relative; }
+.portrait::before {
+  content: ''; position: absolute; inset: 0; transform: translate(18px, 18px) rotate(2.5deg);
+  border-radius: var(--r-lg); background: var(--grad); opacity: .9; z-index: 0;
+}
+.portrait::after {
+  content: ''; position: absolute; inset: -40px; z-index: -1; border-radius: 50%;
+  background: radial-gradient(circle, rgba(124,58,237,.22), transparent 66%); filter: blur(10px);
+}
+.portrait button {
+  position: relative; z-index: 1; display: block; width: 100%; aspect-ratio: 4 / 5; padding: 0;
+  border: 5px solid #fff; background: var(--line); border-radius: var(--r-lg); overflow: hidden; cursor: zoom-in;
+  box-shadow: 0 30px 60px -28px rgba(11,15,25,.55);
+}
+.portrait img {
+  width: 100%; height: 100%; object-fit: cover;
+  object-position: var(--face-x) var(--face-y);
+  transform: scale(var(--face-zoom)); transform-origin: var(--face-x) var(--face-y);
+  transition: transform .6s var(--ease);
+}
+.portrait button:hover img { transform: scale(calc(var(--face-zoom) * 1.04)); }
 
-    /* ── PHOTO LIGHTBOX ── */
-    .lightbox {
-      display: none;
-      position: fixed; inset: 0;
-      background: rgba(0,0,0,.7);
-      z-index: 1000;
-      align-items: center; justify-content: center;
-      backdrop-filter: blur(6px);
-      cursor: pointer;
-      animation: fadeIn .2s ease;
-    }
-    .lightbox.open { display: flex; }
-    .lightbox img {
-      max-width: min(420px, 90vw);
-      max-height: 90vh;
-      border-radius: var(--r);
-      box-shadow: 0 24px 80px rgba(0,0,0,.5);
-      object-fit: cover;
-      animation: zoomIn .25s ease;
-    }
-    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-    @keyframes zoomIn { from { transform: scale(.85); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+/* ───────── Points forts ───────── */
+.highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; padding-bottom: clamp(1rem, 3vw, 2rem); }
+.hl {
+  display: flex; align-items: center; gap: .95rem; padding: 1.1rem 1.2rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow);
+  transition: transform .25s var(--ease), box-shadow .25s, border-color .25s;
+}
+.hl:hover { transform: translateY(-3px); box-shadow: var(--shadow-h); border-color: color-mix(in srgb, var(--accent) 30%, var(--line)); }
+.hl b { display: block; font-size: .98rem; font-weight: 600; color: var(--ink); line-height: 1.3; }
+.hl span { font-size: .83rem; color: var(--muted); }
+.ico {
+  width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center; flex-shrink: 0;
+  background: var(--accent-bg); color: var(--accent-ink);
+}
+.ico svg { width: 21px; height: 21px; }
+.ico.v { background: var(--violet-bg); color: var(--violet); }
+.ico.g { background: var(--ok-bg); color: var(--ok); }
+.ico.a { background: var(--amber-bg); color: var(--amber); }
+.ico.r { background: var(--rose-bg); color: var(--rose); }
 
-    /* ── HERO TEXT ── */
-    .hero-name {
-      font-size: 2rem; font-weight: 800;
-      letter-spacing: -.04em; color: var(--text);
-      margin-bottom: .2rem;
-    }
-    .hero-role { font-size: .88rem; color: var(--muted); margin-bottom: 1rem; }
-    .hero-bio {
-      font-family: 'Lora', serif;
-      font-size: .93rem; color: #374151;
-      line-height: 1.85; max-width: 560px;
-      margin-bottom: 1.4rem;
-    }
+/* ───────── Sections ───────── */
+.section {
+  display: grid; grid-template-columns: 230px 1fr; gap: clamp(1.5rem, 5vw, 4rem);
+  padding: clamp(2rem, 5vw, 3.4rem) 0;
+}
+.section-head { align-self: start; position: sticky; top: 96px; }
+.section-head .ico { margin-bottom: 1rem; }
+.eyebrow { font-size: .74rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); margin-bottom: .5rem; }
+h2 { font-size: 1.55rem; line-height: 1.2; letter-spacing: -.025em; font-weight: 700; color: var(--ink); }
 
-    .pills { display: flex; flex-wrap: wrap; gap: .45rem; }
-    .pill {
-      display: inline-flex; align-items: center; gap: .35rem;
-      padding: .3rem .9rem;
-      border-radius: 999px;
-      font-size: .76rem; font-weight: 600;
-      border: 1px solid var(--border);
-      background: var(--surface); color: var(--muted);
-      transition: .2s; cursor: default;
-    }
-    a.pill, .pill.link { cursor: pointer; }
-    a.pill:hover, .pill.link:hover { border-color: var(--accent-b); color: var(--accent); background: var(--accent-s); }
-    .pill.green { background: var(--green-s); border-color: var(--green-b); color: var(--green); }
-    .pill.amber { background: var(--amber-s); border-color: var(--amber-b); color: var(--amber); }
+.list { display: grid; gap: 1rem; }
+.item {
+  position: relative; padding: 1.4rem 1.6rem 1.5rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow);
+  transition: transform .25s var(--ease), box-shadow .25s, border-color .25s;
+}
+.item:hover { transform: translateY(-2px); box-shadow: var(--shadow-h); border-color: color-mix(in srgb, var(--accent) 24%, var(--line)); }
+.item.is-current { border-color: color-mix(in srgb, var(--accent) 26%, var(--line)); background: linear-gradient(180deg, #fff 0%, #fafbff 100%); }
+.item.is-current::before {
+  content: ''; position: absolute; left: 26px; right: 26px; top: -1px; height: 3px; border-radius: 0 0 6px 6px; background: var(--grad);
+}
+.when {
+  display: flex; align-items: center; flex-wrap: wrap; gap: .5rem .7rem;
+  font-size: .8rem; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; margin-bottom: .75rem;
+}
+.what h3 { font-size: 1.1rem; font-weight: 600; letter-spacing: -.012em; color: var(--ink); line-height: 1.35; }
+.where { font-size: .92rem; color: var(--muted); margin-top: .15rem; }
+.where a { color: var(--accent-ink); border-bottom: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); transition: border-color .2s; }
+.where a:hover { border-color: var(--accent); }
+.points { margin-top: .9rem; display: grid; gap: .45rem; }
+.points li { position: relative; padding-left: 1.15rem; font-size: .93rem; color: var(--text); }
+.points li::before { content: ''; position: absolute; left: 0; top: .66em; width: 6px; height: 6px; border-radius: 50%; background: var(--line-2); }
+.item.is-current .points li::before { background: var(--grad); }
+.item-cta { margin-top: 1.2rem; }
 
-    /* ── LAYOUT ── */
-    .grid {
-      display: grid;
-      grid-template-columns: 1fr 292px;
-      gap: 1.6rem;
-      align-items: stretch;
-    }
-    @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+.badge {
+  display: inline-flex; align-items: center; gap: .35rem; padding: .18rem .65rem; border-radius: 999px;
+  font-size: .72rem; font-weight: 600; letter-spacing: .01em;
+  background: var(--accent-bg); color: var(--accent-ink);
+}
+.badge.ok { background: var(--ok-bg); color: var(--ok); }
 
-    /* Les colonnes s'étendent sur toute la hauteur */
-    .grid > div {
-      display: flex;
-      flex-direction: column;
-    }
-    /* La dernière card de chaque colonne prend l'espace restant */
-    .grid > div > .card:last-child {
-      flex: 1;
-    }
+/* ───────── Compétences ───────── */
+.skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.skill-group {
+  --c: var(--accent-ink); --cb: var(--accent-bg);
+  padding: 1.25rem 1.3rem 1.35rem; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow);
+}
+.skill-group:nth-child(2) { --c: var(--violet); --cb: var(--violet-bg); }
+.skill-group:nth-child(3) { --c: var(--ok);     --cb: var(--ok-bg); }
+.skill-group:nth-child(4) { --c: var(--amber);  --cb: var(--amber-bg); }
+.skill-group:nth-child(5) { --c: var(--rose);   --cb: var(--rose-bg); }
+.skill-group:nth-child(6) { --c: #0e7490;       --cb: #e0f7fb; }
+.skill-group h3 {
+  display: flex; align-items: center; gap: .55rem;
+  font-size: .74rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: .9rem;
+}
+.skill-group h3::before { content: ''; width: 9px; height: 9px; border-radius: 3px; background: var(--c); }
+.chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+.chip {
+  padding: .32rem .8rem; border-radius: 999px; border: 1px solid var(--line);
+  background: #f9fafc; font-size: .85rem; font-weight: 500; color: var(--text);
+}
+.chip.key { background: var(--cb); border-color: transparent; color: var(--c); font-weight: 600; }
+.langs { display: grid; gap: .75rem; }
+.lang { display: flex; align-items: center; justify-content: space-between; gap: 1rem; font-size: .93rem; font-weight: 500; color: var(--ink); }
+.bars { display: flex; gap: 4px; }
+.bars i { width: 24px; height: 6px; border-radius: 3px; background: var(--line); }
+.bars i.on { background: var(--c); }
 
-    /* ── CARD ── */
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--r);
-      box-shadow: var(--sh);
-      padding: 1.8rem 2rem;
-      margin-bottom: 1.6rem;
-      opacity: 0;
-      animation: up .55s ease forwards;
-      transition: box-shadow .25s, border-color .25s;
-      position: relative;
-      overflow: hidden;
-    }
-    .card:hover { box-shadow: var(--sh-h); border-color: var(--accent-b); }
-    .card:nth-child(1) { animation-delay: .10s; }
-    .card:nth-child(2) { animation-delay: .17s; }
-    .card:nth-child(3) { animation-delay: .24s; }
-    .card:nth-child(4) { animation-delay: .31s; }
+/* ───────── Centres d'intérêt ───────── */
+.likes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.like {
+  display: flex; flex-direction: column; gap: .15rem; padding: 1.25rem 1.3rem 1.35rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow);
+  transition: transform .25s var(--ease), box-shadow .25s;
+}
+.like:hover { transform: translateY(-3px); box-shadow: var(--shadow-h); }
+.like .ico { margin-bottom: .8rem; font-size: 1.3rem; }
+.like b { font-size: 1rem; font-weight: 600; color: var(--ink); }
+.like span { font-size: .9rem; color: var(--muted); }
 
-    /* Accent bar en haut de chaque card — supprimée */
-    .card::before { display: none; }
+/* ───────── Contact ───────── */
+.contact {
+  margin: clamp(1rem, 3vw, 2rem) 0 clamp(2.5rem, 6vw, 4rem);
+  background: #0b0f19; color: #fff; border-radius: var(--r-lg);
+  padding: clamp(2rem, 6vw, 4rem); display: grid; grid-template-columns: 1.1fr .9fr; gap: 2.5rem; align-items: center;
+  position: relative; overflow: hidden; isolation: isolate;
+}
+.contact::before {
+  content: ''; position: absolute; z-index: -1; inset: 0;
+  background:
+    radial-gradient(420px 320px at 100% 0%, rgba(124,58,237,.55), transparent 65%),
+    radial-gradient(420px 320px at 0% 100%, rgba(47,75,255,.45), transparent 65%);
+}
+.contact::after {
+  content: ''; position: absolute; z-index: -1; inset: 0;
+  background-image: radial-gradient(rgba(255,255,255,.12) 1px, transparent 1.2px); background-size: 24px 24px;
+  -webkit-mask-image: linear-gradient(120deg, transparent 30%, #000 100%); mask-image: linear-gradient(120deg, transparent 30%, #000 100%);
+}
+.contact h2 { color: #fff; font-size: clamp(1.8rem, 4vw, 2.6rem); letter-spacing: -.035em; line-height: 1.1; margin-bottom: .8rem; }
+.contact p { color: #c3cadb; max-width: 26em; }
+.contact .eyebrow { color: #9aa6c0; }
+.contact .mail { display: inline-block; margin-top: 1.2rem; color: #fff; font-weight: 600; border-bottom: 1px solid rgba(255,255,255,.35); padding-bottom: 2px; word-break: break-all; }
+.contact .mail:hover { border-color: #fff; }
+.links { display: grid; gap: .6rem; }
+.links .btn { justify-content: flex-start; width: 100%; background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.18); color: #fff; backdrop-filter: blur(6px); }
+.links .btn:hover { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.45); box-shadow: none; }
+.links .btn .arrow { margin-left: auto; }
+.links .btn-primary { background: #fff; color: var(--ink); border-color: #fff; box-shadow: 0 14px 30px -14px rgba(255,255,255,.5); }
+.links .btn-primary:hover { background: #eef1ff; border-color: #eef1ff; filter: none; }
 
-    .ct {
-      font-size: .65rem; font-weight: 700;
-      letter-spacing: .15em; text-transform: uppercase;
-      color: var(--sub);
-      margin-bottom: 1.4rem;
-      display: flex; align-items: center; gap: .6rem;
-    }
-    .ct::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+.footer { border-top: 1px solid var(--line); padding: 1.8rem 0 2.4rem; font-size: .85rem; color: var(--muted); }
+.footer .wrap { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; justify-content: space-between; }
 
-    /* ── TIMELINE ── */
-    .tl { display: flex; flex-direction: column; }
+/* ───────── Lightbox ───────── */
+.lightbox {
+  position: fixed; inset: 0; z-index: 200; display: none; place-items: center;
+  background: rgba(11,15,25,.78); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); cursor: zoom-out;
+}
+.lightbox.open { display: grid; animation: fade .2s ease; }
+.lightbox img { max-width: min(520px, 92vw); max-height: 88vh; border-radius: 20px; box-shadow: 0 30px 90px rgba(0,0,0,.5); animation: pop .25s var(--ease); }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pop { from { transform: scale(.94); opacity: 0; } to { transform: none; opacity: 1; } }
 
-    .tli {
-      padding: 1rem 0 1rem 1.5rem;
-      border-left: 2px solid var(--border);
-      position: relative;
-      opacity: 1; transform: none;
-      transition: opacity .4s, transform .4s;
-    }
-    .tli.animate { opacity: 0; transform: translateY(10px); }
-    .tli.animate.vis { opacity: 1; transform: none; }
-    .tli:last-child { padding-bottom: 0; }
-    .tli::before {
-      content: '';
-      position: absolute; left: -5px; top: 1.35rem;
-      width: 8px; height: 8px;
-      background: var(--accent); border-radius: 50%;
-      border: 2px solid #fff;
-      box-shadow: 0 0 0 2px var(--accent-b);
-    }
-    .tli.current::before { background: var(--green); box-shadow: 0 0 0 2px var(--green-b); }
-    .tli.auto { border-left-color: var(--amber-b); }
-    .tli.auto::before { background: var(--amber); box-shadow: 0 0 0 2px var(--amber-b); }
+/* ───────── Reveal ───────── */
+.js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+.js .reveal.in { opacity: 1; transform: none; }
 
-    .tl-date { font-size: .7rem; font-weight: 700; color: var(--accent); letter-spacing: .04em; margin-bottom: .12rem; }
-    .tli.current .tl-date { color: var(--green); }
-    .tli.auto .tl-date { color: var(--amber); }
+/* ───────── Responsive ───────── */
+@media (max-width: 900px) {
+  .section { grid-template-columns: 1fr; gap: 1.4rem; }
+  .section-head { position: static; display: flex; align-items: center; gap: 1rem; }
+  .section-head .ico { margin-bottom: 0; }
+  .contact { grid-template-columns: 1fr; }
+  .highlights { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .wrap { width: min(100% - 2.2rem, var(--maxw)); }
+  .nav a:not(.btn) { display: none; }
+  .hero { grid-template-columns: 1fr; }
+  .portrait { order: -1; justify-self: start; width: 200px; margin-bottom: .5rem; }
+  .portrait::before { transform: translate(10px, 10px) rotate(2.5deg); }
+  .item { padding: 1.2rem 1.2rem 1.3rem; }
+  .skills, .likes { grid-template-columns: 1fr; }
+  .actions .btn { flex: 1 1 100%; }
+  .actions .btn-sm-mobile { flex: 1 1 calc(50% - .35rem); }
+}
 
-    .tl-badge {
-      display: inline-block;
-      padding: .08rem .5rem;
-      border-radius: 999px;
-      font-size: .65rem; font-weight: 700;
-      margin-left: .45rem; vertical-align: middle;
-    }
-    .tl-badge.green { background: var(--green-s); border: 1px solid var(--green-b); color: var(--green); }
-    .tl-badge.amber { background: var(--amber-s); border: 1px solid var(--amber-b); color: var(--amber); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
 
-    .tl-title { font-size: .93rem; font-weight: 600; color: var(--text); margin-bottom: .08rem; }
-    .tl-sub { font-size: .81rem; color: var(--muted); margin-bottom: .5rem; }
-    .tl-sub a { color: var(--accent); border-bottom: 1px dotted var(--accent-b); transition: border-color .2s; }
-    .tl-sub a:hover { border-color: var(--accent); }
-
-    .tl-ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: .18rem; }
-    .tl-ul li { font-size: .83rem; color: #4b5563; padding-left: 1rem; position: relative; }
-    .tl-ul li::before { content: '–'; position: absolute; left: 0; color: var(--border2); }
-
-    /* ── CARTE DONJON (spéciale) ── */
-    .donjon-card {
-      border-color: #e0e7ff;
-      background: linear-gradient(160deg, #fafbff 0%, #f0f4ff 100%);
-    }
-    .donjon-card .ct { color: #6366f1; }
-    .donjon-card .ct::after { background: #e0e7ff; }
-    .donjon-card:hover { box-shadow: 0 8px 32px rgba(99,102,241,.13); border-color: #c7d2fe; }
-    .donjon-card .tli { border-left-color: #c7d2fe; }
-    .donjon-card .tli::before { background: #6366f1; box-shadow: 0 0 0 2px #c7d2fe; }
-    .donjon-card .tl-date { color: #6366f1; }
-    .donjon-card .tl-sub a { color: #6366f1; border-bottom: 1px dotted #c7d2fe; }
-
-    .donjon-badge {
-      display: inline-flex; align-items: center; gap: .4rem;
-      padding: .08rem .6rem;
-      background: #eef2ff;
-      border: 1px solid #c7d2fe;
-      border-radius: 999px;
-      font-size: .65rem; font-weight: 700; color: #6366f1;
-    }
-
-    /* ── SKILLS ── */
-    .sg { margin-bottom: 1.1rem; }
-    .sg:last-child { margin-bottom: 0; }
-    .sl { font-size: .67rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--sub); margin-bottom: .5rem; }
-    .tags { display: flex; flex-wrap: wrap; gap: .38rem; }
-    .tag {
-      display: inline-block;
-      padding: .25rem .72rem;
-      background: var(--tag); border: 1px solid var(--border);
-      border-radius: var(--rs);
-      font-size: .76rem; font-weight: 500; color: #374151;
-      transition: .2s;
-    }
-    .tag:hover, .tag.hi { background: var(--accent-s); border-color: var(--accent-b); color: var(--accent); }
-    .tag.purple { background: #eef2ff; border-color: #c7d2fe; color: #6366f1; }
-
-    /* ── LANG BARS ── */
-    .lrow { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid var(--border); }
-    .lrow:last-child { border-bottom: none; }
-    .ln { font-size: .88rem; font-weight: 500; white-space: nowrap; }
-    .dots { display: flex; gap: 4px; align-items: center; flex-shrink: 0; }
-    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--border2); flex-shrink: 0; display: block; }
-    .dot.on { background: var(--accent); }
-
-    /* ── INFO LIST ── */
-    .il { display: flex; flex-direction: column; gap: .8rem; }
-    .ir { display: flex; align-items: flex-start; gap: .7rem; }
-    .ii {
-      width: 30px; height: 30px;
-      border-radius: var(--rs);
-      background: var(--tag); border: 1px solid var(--border);
-      display: flex; align-items: center; justify-content: center;
-      font-size: .85rem; flex-shrink: 0;
-    }
-    .ik { font-size: .66rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--sub); }
-    .iv { font-size: .85rem; font-weight: 500; color: var(--text); }
-    .iv a { color: var(--accent); transition: opacity .2s; }
-    .iv a:hover { opacity: .75; text-decoration: underline; }
-
-    /* ── INTERESTS ── */
-    .interests-grid { display: flex; flex-direction: column; gap: .4rem; }
-    .it {
-      background: var(--tag); border: 1px solid var(--border);
-      border-radius: var(--rs); padding: .6rem .9rem;
-      transition: .2s; cursor: default;
-      display: flex; align-items: center; gap: .75rem;
-    }
-    .it:hover { background: var(--accent-s); border-color: var(--accent-b); }
-    .it .ico { font-size: 1.1rem; flex-shrink: 0; }
-    .it-text { }
-    .it .nm { font-size: .82rem; font-weight: 600; color: var(--text); }
-    .it .ds { font-size: .72rem; color: var(--muted); }
-
-    /* ── SOCIAL BUTTONS ── */
-    .social-btns { display: flex; flex-direction: column; gap: .5rem; }
-    .social-btn {
-      display: flex; align-items: center; gap: .75rem;
-      padding: .55rem .8rem;
-      border-radius: var(--rs);
-      border: 1px solid var(--border);
-      background: var(--tag);
-      font-size: .8rem; font-weight: 600;
-      transition: .2s; cursor: pointer;
-      text-decoration: none; color: var(--text);
-      white-space: nowrap; overflow: hidden;
-    }
-    .social-label { flex: 1; min-width: 0; overflow: hidden; }
-    .social-label > div:first-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .social-btn:hover { transform: translateX(4px); box-shadow: 0 4px 12px rgba(0,0,0,.08); }
-    .social-btn.li { border-color: #bfdbfe; }
-    .social-btn.li:hover { background: var(--accent-s); color: var(--accent); border-color: var(--accent-b); }
-    .social-btn.ig { border-color: #fbcfe8; }
-    .social-btn.ig:hover { background: #fdf2f8; color: #9d174d; border-color: #fbcfe8; }
-    .social-btn.dj { border-color: #c7d2fe; }
-    .social-btn.dj:hover { background: #eef2ff; color: #6366f1; border-color: #a5b4fc; }
-    .social-icon { width: 28px; height: 28px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: .9rem; flex-shrink: 0; }
-    .social-icon.li { background: #2563eb; color: #fff; font-weight: 900; font-size: .7rem; }
-    .social-icon.ig { background: linear-gradient(135deg,#f97316,#ec4899,#8b5cf6); color: #fff; }
-    .social-icon.dj { background: #6366f1; color: #fff; }
-    .social-handle { font-size: .72rem; font-weight: 400; color: var(--sub); }
-    .social-arrow { color: var(--sub); font-size: .8rem; transition: transform .2s; }
-    .social-btn:hover .social-arrow { transform: translateX(3px); color: inherit; }
-
-    @keyframes up {
-      from { opacity: 0; transform: translateY(16px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-
-    /* ── FOOTER ── */
-    .footer {
-      text-align: center;
-      padding: 2rem 1.5rem;
-      font-size: .76rem;
-      color: var(--sub);
-      border-top: 1px solid var(--border);
-      margin-top: 0;
-      letter-spacing: .02em;
-      position: relative;
-      z-index: 1;
-    }
-  </style>
+@media print {
+  .top, .actions, .lightbox, .contact .links, body::before, body::after { display: none !important; }
+  body { background: #fff; }
+  .reveal { opacity: 1 !important; transform: none !important; }
+  .item, .skill-group, .like, .hl { box-shadow: none; }
+  .contact { background: none; color: var(--ink); padding: 0; }
+  .contact::before, .contact::after { display: none; }
+  .contact h2, .contact .mail { color: var(--ink); }
+  .contact p { color: var(--muted); }
+}
+</style>
 </head>
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<!-- ═══ HEADER ═══ -->
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a href="#" class="brand" aria-label="Zao Barrez-Girardot — haut de page">
+      <span class="brand-mark">ZB</span>
+      <span>Zao Barrez-Girardot</span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#experiences">Expériences</a>
+      <a href="#formations">Formations</a>
+      <a href="#competences">Compétences</a>
+      <a href="#contact" class="btn btn-primary btn-sm">Me contacter</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
 <div class="wrap">
 
   <!-- ═══ HERO ═══ -->
-  <div class="hero">
-    <div class="av" id="avWrap" title="Cliquer pour agrandir">
-      <img src="photo.jpg" alt="Zao Barrez-Girardot" id="avImg"/>
-      <div class="av-dot"></div>
-    </div>
-
-    <div>
-      <h1 class="hero-name">Zao Barrez-Girardot</h1>
-      <p class="hero-role">Conseiller vendeur · Les Gentlemen du Jeu &nbsp;·&nbsp; BTS MCO, Sup de Vente Paris</p>
-      <p class="hero-bio">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="status"><span class="dot"></span>En CDI — Les Gentlemen du Jeu</p>
+      <h1><span class="first">Zao</span> <span>Barrez-Girardot</span></h1>
+      <p class="role">Conseiller vendeur · BTS MCO, Sup de Vente Paris</p>
+      <p class="bio">
         Conseiller vendeur en CDI, issu d'un BTS Management Commercial Opérationnel suivi en alternance,
         passionné par l'univers du jeu et entrepreneur dans ce même domaine.
         Créatif, communicant et à l'écoute, je mets mes compétences au service
         d'une expérience client de qualité.
       </p>
-      <div class="pills">
-        <span class="pill green">🟢 En CDI — Les Gentlemen du Jeu</span>
-        <a href="#" class="pill link" id="email-pill">✉️ <span id="email-txt"></span></a>
-        <span class="pill">📍 Bagnolet (93)</span>
-        <span class="pill" id="age-pill">📅 …</span>
+      <div class="actions">
+        <a href="#contact" class="btn btn-primary" data-mail>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          Me contacter
+        </a>
+        <a href="https://www.linkedin.com/in/zaobarrezgirardot" target="_blank" rel="noopener" class="btn btn-sm-mobile">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://donjondelaguilde.fr" target="_blank" rel="noopener" class="btn btn-sm-mobile">
+          Le Donjon de la Guilde
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
       </div>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Bagnolet (93)</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg><span id="age-pill">…</span></li>
+      </ul>
     </div>
-  </div>
+
+    <figure class="portrait" id="avWrap">
+      <button type="button" aria-label="Agrandir la photo de Zao Barrez-Girardot">
+        <img src="photo.jpg" alt="Portrait de Zao Barrez-Girardot" id="avImg" width="732" height="707"/>
+      </button>
+    </figure>
+  </section>
+
+  <!-- ═══ EN BREF ═══ -->
+  <section class="highlights reveal" aria-label="En bref">
+    <a class="hl" href="#experiences"><span class="ico g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><div><b>CDI — Conseiller vendeur</b><span>Les Gentlemen du Jeu</span></div></a>
+    <a class="hl" href="#formations"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></span><div><b>BTS MCO obtenu</b><span>Sup de Vente Paris · 2024 – 2026</span></div></a>
+    <a class="hl" href="#donjon"><span class="ico v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6"/></svg></span><div><b>Le Donjon de la Guilde</b><span>Boutique Shopify · depuis 2025</span></div></a>
+  </section>
 
   <!-- Lightbox -->
-  <div class="lightbox" id="lightbox">
-    <img src="photo.jpg" alt="Zao Barrez-Girardot"/>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+    <img src="photo.jpg" alt="Portrait de Zao Barrez-Girardot"/>
   </div>
 
-  <!-- ═══ GRID ═══ -->
-  <div class="grid">
-
-    <!-- ── GAUCHE ── -->
-    <div>
-
-      <!-- EXPÉRIENCES -->
-      <div class="card">
-        <p class="ct">Expériences professionnelles</p>
-        <div class="tl">
-
-          <div class="tli current">
-            <div class="tl-date">Sept. 2026 – Aujourd'hui <span class="tl-badge green">En cours</span></div>
-            <div class="tl-title">Conseiller vendeur — CDI</div>
-            <div class="tl-sub">Les Gentlemen du Jeu</div>
-            <ul class="tl-ul">
-              <li>Accueil et conseil client sur l'offre de jeux de société et jeux de rôle</li>
-              <li>Vente active et fidélisation de la clientèle</li>
-              <li>Mise en rayon, gestion des stocks et tenue de caisse</li>
-              <li>Animation et démonstration de jeux en magasin</li>
-              <li>Organisation et animation de soirées TCG : création des événements, gestion des tournois</li>
-              <li>Veille sur les sorties TCG et JDR, connaissance des formats de jeu</li>
-              <li>Mise en ligne et contrôle des fiches produits sur le site web</li>
-            </ul>
-          </div>
-          
-          <div class="tli">
-          <div class="tl-date">Sept. 2024 – 2026</div>
-          <div class="tl-title">Conseiller vendeur — Alternance</div>
-          <div class="tl-sub">Les Gentlemen du Jeu · BTS MCO</div>
-          </div>
-
-          <div class="tli">
-            <div class="tl-date">Fév. 2024</div>
-            <div class="tl-title">Agent de distribution — Magazine Akiltour</div>
-            <div class="tl-sub">Festival International des Jeux (FIJ) · Cannes</div>
-            <ul class="tl-ul">
-              <li>Organisation et distribution du magazine gratuit Akiltour</li>
-              <li>Coordination avec les équipes de l'événement</li>
-              <li>Mise en place du stand, gestion des stocks</li>
-              <li>Réactivité face aux imprévus sur le terrain</li>
-            </ul>
-          </div>
-
-          <div class="tli">
-            <div class="tl-date">Juil. 2023</div>
-            <div class="tl-title">Agent d'accueil et de distribution — Magazine Akiltour</div>
-            <div class="tl-sub">Paris est Ludique (PEL) · Paris</div>
-          </div>
-
-          <div class="tli">
-            <div class="tl-date">Juil. 2022</div>
-            <div class="tl-title">Agent d'accueil et de distribution — Magazine Akiltour</div>
-            <div class="tl-sub">Paris est Ludique (PEL) · Paris</div>
-            <ul class="tl-ul">
-              <li>Accueil positif des visiteurs à l'entrée du salon</li>
-              <li>Orientation des participants et réponse à leurs questions</li>
-              <li>Collaboration avec l'équipe événementielle</li>
-            </ul>
-          </div>
-
-        </div>
+  <!-- ═══ EXPÉRIENCES ═══ -->
+  <section class="section reveal" id="experiences">
+    <div class="section-head">
+      <span class="ico g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span>
+      <div>
+        <p class="eyebrow">Parcours</p>
+        <h2>Expériences professionnelles</h2>
       </div>
+    </div>
+    <div class="list">
 
-      <!-- DONJON DE LA GUILDE -->
-      <div class="card donjon-card">
-        <p class="ct">Auto-entrepreneur <span class="donjon-badge">🐉 Actif</span></p>
-        <div class="tl">
-          <div class="tli current" style="border-left-color:#c7d2fe">
-            <div class="tl-date" style="color:#6366f1">2025 – Aujourd'hui <span class="tl-badge" style="background:#eef2ff;border:1px solid #c7d2fe;color:#6366f1">En activité</span></div>
-            <div class="tl-title">Fondateur &amp; gérant — Le Donjon de la Guilde</div>
-            <div class="tl-sub"><a href="https://donjondelaguilde.fr" target="_blank" style="color:#6366f1;border-bottom:1px dotted #c7d2fe">donjondelaguilde.fr</a></div>
-            <ul class="tl-ul">
-              <li>Boutique en ligne spécialisée dans la vente de figurines pré-peintes sous licence officielle et d'accessoires pour JDR (D&D, Pathfinder…)</li>
-              <li>Gestion complète de l'e-commerce : catalogue, commandes, stocks, expéditions</li>
-              <li>Création et gestion de la boutique Shopify</li>
-              <li>Communication et marketing digital autour du produit</li>
-              <li>Relation client et service après-vente</li>
-            </ul>
-          </div>
+      <article class="item is-current">
+        <div class="when">Sept. 2026 – Aujourd'hui <span class="badge ok">En cours</span></div>
+        <div class="what">
+          <h3>Conseiller vendeur — CDI</h3>
+          <p class="where">Les Gentlemen du Jeu</p>
+          <ul class="points">
+            <li>Accueil et conseil client sur l'offre de jeux de société et jeux de rôle</li>
+            <li>Vente active et fidélisation de la clientèle</li>
+            <li>Mise en rayon, gestion des stocks et tenue de caisse</li>
+            <li>Animation et démonstration de jeux en magasin</li>
+            <li>Organisation et animation de soirées TCG : création des événements, gestion des tournois</li>
+            <li>Veille sur les sorties TCG et JDR, connaissance des formats de jeu</li>
+            <li>Mise en ligne et contrôle des fiches produits sur le site web</li>
+          </ul>
         </div>
-      </div>
+      </article>
 
-      <!-- FORMATIONS -->
-      <div class="card">
-        <p class="ct">Formations</p>
-        <div class="tl">
-
-          <div class="tli" id="bts-entry">
-            <!-- Le badge et le point changent automatiquement en juillet 2026 -->
-            <div class="tl-date" id="bts-date">2024 – 2026</div>
-            <div class="tl-title">BTS Management Commercial Opérationnel — Alternance</div>
-            <div class="tl-sub">Sup de Vente · Paris 14e</div>
-            <ul class="tl-ul">
-              <li>Contact école : Franck Bizeul — <span id="bizeul-email"></span></li>
-            </ul>
-          </div>
-
-          <div class="tli">
-            <div class="tl-date">2021 – 2024</div>
-            <div class="tl-title">Baccalauréat Général</div>
-            <div class="tl-sub">St Benoît de l'Europe · Bagnolet</div>
-            <ul class="tl-ul">
-              <li>Spécialités : Sciences Économiques et Sociales + Mathématiques</li>
-              <li>Option Art</li>
-            </ul>
-          </div>
-
-          <div class="tli">
-            <div class="tl-date">2021</div>
-            <div class="tl-title">Brevet des Collèges</div>
-            <div class="tl-sub">St Benoît de l'Europe · Bagnolet</div>
-          </div>
-
+      <article class="item">
+        <div class="when">Sept. 2024 – 2026</div>
+        <div class="what">
+          <h3>Conseiller vendeur — Alternance</h3>
+          <p class="where">Les Gentlemen du Jeu · BTS MCO</p>
         </div>
-      </div>
+      </article>
+
+      <article class="item">
+        <div class="when">Fév. 2024</div>
+        <div class="what">
+          <h3>Agent de distribution — Magazine Akiltour</h3>
+          <p class="where">Festival International des Jeux (FIJ) · Cannes</p>
+          <ul class="points">
+            <li>Organisation et distribution du magazine gratuit Akiltour</li>
+            <li>Coordination avec les équipes de l'événement</li>
+            <li>Mise en place du stand, gestion des stocks</li>
+            <li>Réactivité face aux imprévus sur le terrain</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="when">Juil. 2023</div>
+        <div class="what">
+          <h3>Agent d'accueil et de distribution — Magazine Akiltour</h3>
+          <p class="where">Paris est Ludique (PEL) · Paris</p>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="when">Juil. 2022</div>
+        <div class="what">
+          <h3>Agent d'accueil et de distribution — Magazine Akiltour</h3>
+          <p class="where">Paris est Ludique (PEL) · Paris</p>
+          <ul class="points">
+            <li>Accueil positif des visiteurs à l'entrée du salon</li>
+            <li>Orientation des participants et réponse à leurs questions</li>
+            <li>Collaboration avec l'équipe événementielle</li>
+          </ul>
+        </div>
+      </article>
 
     </div>
+  </section>
 
-    <!-- ── DROITE ── -->
-    <div>
-
-      <!-- COMPÉTENCES -->
-      <div class="card">
-        <p class="ct">Compétences</p>
-
-        <div class="sg">
-          <p class="sl">Commerce &amp; vente</p>
-          <div class="tags">
-            <span class="tag hi">Conseil client</span>
-            <span class="tag hi">Vente</span>
-            <span class="tag">Gestion des stocks</span>
-            <span class="tag">Mise en rayon</span>
-            <span class="tag">Prestashop</span>
-            <span class="tag">Sora Caisse</span>
-          </div>
-        </div>
-
-        <div class="sg">
-          <p class="sl">E-commerce &amp; digital</p>
-          <div class="tags">
-            <span class="tag purple">Shopify</span>
-            <span class="tag purple">E-commerce</span>
-            <span class="tag purple">Marketing digital</span>
-            <span class="tag purple">Relation client</span>
-            <span class="tag purple">Outils IA</span>
-          </div>
-        </div>
-
-        <div class="sg">
-          <p class="sl">Savoir-être</p>
-          <div class="tags">
-            <span class="tag hi">Créativité</span>
-            <span class="tag hi">Écoute</span>
-            <span class="tag">Optimisme</span>
-            <span class="tag">Travail d'équipe</span>
-            <span class="tag">Adaptabilité</span>
-            <span class="tag">Sens du service</span>
-          </div>
-        </div>
-
-        <div class="sg">
-          <p class="sl">Expertise jeux</p>
-          <div class="tags">
-            <span class="tag hi">Connaissance des jeux</span>
-            <span class="tag">Jeux de société</span>
-            <span class="tag">Jeux de rôle</span>
-          </div>
-        </div>
-
-        <div class="sg">
-          <p class="sl">Informatique</p>
-          <div class="tags">
-            <span class="tag">Suite Office</span>
-            <span class="tag">Windows</span>
-            <span class="tag">Pix · 600 pts</span>
-          </div>
-        </div>
-
-        <div class="sg">
-          <p class="sl">Langues</p>
-          <div class="lrow">
-            <span class="ln">Français</span>
-            <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div>
-          </div>
-          <div class="lrow">
-            <span class="ln">Anglais B1</span>
-            <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div></div>
-          </div>
-        </div>
-
+  <!-- ═══ DONJON DE LA GUILDE ═══ -->
+  <section class="section reveal" id="donjon">
+    <div class="section-head">
+      <span class="ico v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6"/></svg></span>
+      <div>
+        <p class="eyebrow">Entrepreneuriat</p>
+        <h2>Auto-entrepreneur</h2>
       </div>
-
-      <!-- CONTACT -->
-      <div class="card">
-        <p class="ct">Contact</p>
-        <div class="il">
-          <div class="ir">
-            <div class="ii">✉️</div>
-            <div>
-              <div class="ik">Email</div>
-              <div class="iv"><a href="#" id="email-link2"></a></div>
-            </div>
-          </div>
-          <div class="ir">
-            <div class="ii">📍</div>
-            <div><div class="ik">Ville</div><div class="iv">Bagnolet, 93</div></div>
-          </div>
-          <div class="ir">
-            <div class="ii">🎂</div>
-            <div><div class="ik">Âge</div><div class="iv" id="age-side">—</div></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- RÉSEAUX -->
-      <div class="card">
-        <p class="ct">Réseaux &amp; liens</p>
-        <div class="social-btns">
-          <a href="https://www.linkedin.com/in/zaobarrezgirardot" target="_blank" class="social-btn li">
-            <div class="social-icon li">in</div>
-            <div class="social-label">
-              <div>LinkedIn</div>
-              <div class="social-handle">Zao Barrez-Girardot</div>
-            </div>
-            <span class="social-arrow">→</span>
-          </a>
-          <a href="https://www.instagram.com/Ka1arma" target="_blank" class="social-btn ig">
-            <div class="social-icon ig">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-            </div>
-            <div class="social-label">
-              <div>Instagram</div>
-              <div class="social-handle">@Ka1arma</div>
-            </div>
-            <span class="social-arrow">→</span>
-          </a>
-          <a href="https://donjondelaguilde.fr" target="_blank" class="social-btn dj">
-            <div class="social-icon dj">🐉</div>
-            <div class="social-label">
-              <div>Le Donjon de la Guilde</div>
-              <div class="social-handle">donjondelaguilde.fr</div>
-            </div>
-            <span class="social-arrow">→</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- CENTRES D'INTÉRÊT -->
-      <div class="card">
-        <p class="ct">Centres d'intérêt</p>
-        <div class="interests-grid">
-          <div class="it">
-            <div class="ico">🐉</div>
-            <div class="it-text">
-              <div class="nm">Jeux de rôle</div>
-              <div class="ds">Maître du Jeu depuis <span id="jdr-years"></span></div>
-            </div>
-          </div>
-          <div class="it">
-            <div class="ico">🎲</div>
-            <div class="it-text">
-              <div class="nm">Jeux de société</div>
-              <div class="ds">Culture ludique</div>
-            </div>
-          </div>
-          <div class="it">
-            <div class="ico">📚</div>
-            <div class="it-text">
-              <div class="nm">Littérature fantastique</div>
-              <div class="ds">Fantasy, heroic fantasy, univers imaginaires</div>
-            </div>
+    </div>
+    <div class="list">
+      <article class="item is-current">
+        <div class="when">2025 – Aujourd'hui <span class="badge">En activité</span></div>
+        <div class="what">
+          <h3>Fondateur &amp; gérant — Le Donjon de la Guilde</h3>
+          <p class="where"><a href="https://donjondelaguilde.fr" target="_blank" rel="noopener">donjondelaguilde.fr</a></p>
+          <ul class="points">
+            <li>Boutique en ligne spécialisée dans la vente de figurines pré-peintes sous licence officielle et d'accessoires pour JDR (D&amp;D, Pathfinder…)</li>
+            <li>Gestion complète de l'e-commerce : catalogue, commandes, stocks, expéditions</li>
+            <li>Création et gestion de la boutique Shopify</li>
+            <li>Communication et marketing digital autour du produit</li>
+            <li>Relation client et service après-vente</li>
+          </ul>
+          <div class="item-cta">
+            <a href="https://donjondelaguilde.fr" target="_blank" rel="noopener" class="btn btn-sm">
+              Visiter la boutique
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
           </div>
         </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══ FORMATIONS ═══ -->
+  <section class="section reveal" id="formations">
+    <div class="section-head">
+      <span class="ico "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></span>
+      <div>
+        <p class="eyebrow">Études</p>
+        <h2>Formations</h2>
       </div>
+    </div>
+    <div class="list">
+
+      <article class="item" id="bts-entry">
+        <!-- Le badge change automatiquement en juillet 2026 -->
+        <div class="when" id="bts-date">2024 – 2026</div>
+        <div class="what">
+          <h3>BTS Management Commercial Opérationnel — Alternance</h3>
+          <p class="where">Sup de Vente · Paris 14e</p>
+          <ul class="points">
+            <li>Contact école : Franck Bizeul — <span id="bizeul-email"></span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="when">2021 – 2024</div>
+        <div class="what">
+          <h3>Baccalauréat Général</h3>
+          <p class="where">St Benoît de l'Europe · Bagnolet</p>
+          <ul class="points">
+            <li>Spécialités : Sciences Économiques et Sociales + Mathématiques</li>
+            <li>Option Art</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="when">2021</div>
+        <div class="what">
+          <h3>Brevet des Collèges</h3>
+          <p class="where">St Benoît de l'Europe · Bagnolet</p>
+        </div>
+      </article>
 
     </div>
-  </div>
+  </section>
+
+  <!-- ═══ COMPÉTENCES ═══ -->
+  <section class="section reveal" id="competences">
+    <div class="section-head">
+      <span class="ico a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg></span>
+      <div>
+        <p class="eyebrow">Savoir-faire</p>
+        <h2>Compétences</h2>
+      </div>
+    </div>
+    <div>
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Commerce &amp; vente</h3>
+          <div class="chips">
+            <span class="chip key">Conseil client</span>
+            <span class="chip key">Vente</span>
+            <span class="chip">Gestion des stocks</span>
+            <span class="chip">Mise en rayon</span>
+            <span class="chip">Prestashop</span>
+            <span class="chip">Sora Caisse</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>E-commerce &amp; digital</h3>
+          <div class="chips">
+            <span class="chip key">Shopify</span>
+            <span class="chip key">E-commerce</span>
+            <span class="chip">Marketing digital</span>
+            <span class="chip">Relation client</span>
+            <span class="chip">Outils IA</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Savoir-être</h3>
+          <div class="chips">
+            <span class="chip key">Créativité</span>
+            <span class="chip key">Écoute</span>
+            <span class="chip">Optimisme</span>
+            <span class="chip">Travail d'équipe</span>
+            <span class="chip">Adaptabilité</span>
+            <span class="chip">Sens du service</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Expertise jeux</h3>
+          <div class="chips">
+            <span class="chip key">Connaissance des jeux</span>
+            <span class="chip">Jeux de société</span>
+            <span class="chip">Jeux de rôle</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Informatique</h3>
+          <div class="chips">
+            <span class="chip">Suite Office</span>
+            <span class="chip">Windows</span>
+            <span class="chip">Pix · 600 pts</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Langues</h3>
+          <div class="langs">
+            <div class="lang"><span>Français</span><span class="bars" role="img" aria-label="Niveau 5 sur 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+            <div class="lang"><span>Anglais B1</span><span class="bars" role="img" aria-label="Niveau 3 sur 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CENTRES D'INTÉRÊT ═══ -->
+  <section class="section reveal" id="interets">
+    <div class="section-head">
+      <span class="ico r"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1" fill="currentColor"/></svg></span>
+      <div>
+        <p class="eyebrow">En dehors du travail</p>
+        <h2>Centres d'intérêt</h2>
+      </div>
+    </div>
+    <div class="likes">
+      <div class="like"><span class="ico v">🐉</span><b>Jeux de rôle</b><span>Maître du Jeu depuis <span id="jdr-years"></span></span></div>
+      <div class="like"><span class="ico a">🎲</span><b>Jeux de société</b><span>Culture ludique</span></div>
+      <div class="like"><span class="ico r">📚</span><b>Littérature fantastique</b><span>Fantasy, heroic fantasy, univers imaginaires</span></div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="contact reveal" id="contact">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Envie d'échanger ?</h2>
+      <p>Un message suffit, je réponds avec plaisir.</p>
+      <a href="#" class="mail" id="email-link2" data-mail></a>
+    </div>
+    <div class="links">
+      <a href="#" class="btn btn-primary" data-mail>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        Écrire un email
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/zaobarrezgirardot" target="_blank" rel="noopener" class="btn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        LinkedIn
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+      <a href="https://www.instagram.com/Ka1arma" target="_blank" rel="noopener" class="btn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        Instagram · @Ka1arma
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+      <a href="https://donjondelaguilde.fr" target="_blank" rel="noopener" class="btn">
+        Le Donjon de la Guilde
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+    </div>
+  </section>
 
 </div>
+</main>
 
 <footer class="footer">
-  © <span id="yr"></span> Zao Barrez-Girardot &nbsp;·&nbsp; Bagnolet (93) &nbsp;·&nbsp; <span id="email-footer"></span>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Zao Barrez-Girardot · Bagnolet (93)</span>
+    <span id="email-footer"></span>
+  </div>
 </footer>
 
 <script>
-  /* ── Email reconstruit via charCodes (anti-Cloudflare) ── */
-  (function() {
-    // zaogirardot@gmail.com — écrit en codes ASCII pour éviter l'obfuscation
+  document.documentElement.classList.add('js');
+
+  /* ── Email reconstruit via charCodes (anti-bot / anti-Cloudflare) ── */
+  (function () {
+    // adresse écrite en codes ASCII pour éviter l'obfuscation automatique
     var e = [122,97,111,103,105,114,97,114,100,111,116,64,103,109,97,105,108,46,99,111,109];
-    var email = e.map(function(c){return String.fromCharCode(c);}).join('');
+    var email = e.map(function (c) { return String.fromCharCode(c); }).join('');
     var mailto = 'mail' + 'to:' + email;
 
-    var pill = document.getElementById('email-pill');
-    var txt  = document.getElementById('email-txt');
-    var lnk2 = document.getElementById('email-link2');
-    var ftr  = document.getElementById('email-footer');
-    if (pill) pill.href = mailto;
-    if (txt)  txt.textContent = email;
-    if (lnk2) { lnk2.href = mailto; lnk2.textContent = email; }
-    if (ftr)  ftr.textContent = email;
+    document.querySelectorAll('[data-mail]').forEach(function (el) { el.href = mailto; });
+    var lnk = document.getElementById('email-link2');
+    if (lnk) lnk.textContent = email;
+    var ftr = document.getElementById('email-footer');
+    if (ftr) ftr.textContent = email;
 
     // Franck Bizeul
     var b = [102,98,105,122,101,117,108,64,115,117,112,100,101,118,46,102,114];
-    var bEmail = b.map(function(c){return String.fromCharCode(c);}).join('');
+    var bEmail = b.map(function (c) { return String.fromCharCode(c); }).join('');
     var bEl = document.getElementById('bizeul-email');
     if (bEl) {
       var a = document.createElement('a');
       a.href = 'mail' + 'to:' + bEmail;
       a.textContent = bEmail;
+      a.style.borderBottom = '1px solid var(--line-2)';
       bEl.appendChild(a);
     }
   })();
 
   /* ── Âge calculé dynamiquement ── */
   (function () {
-    const birth = new Date(2006, 8, 20);
-    const today = new Date();
-    let age = today.getFullYear() - birth.getFullYear();
+    var birth = new Date(2006, 8, 20);
+    var today = new Date();
+    var age = today.getFullYear() - birth.getFullYear();
     if (today < new Date(today.getFullYear(), 8, 20)) age--;
-    const txt = age + ' ans';
-    const agePill = document.getElementById('age-pill');
-    const ageSide = document.getElementById('age-side');
-    if (agePill) agePill.textContent = '📅 ' + txt;
-    if (ageSide) ageSide.textContent = txt;
-    const yr = document.getElementById('yr');
+    var agePill = document.getElementById('age-pill');
+    if (agePill) agePill.textContent = age + ' ans';
+    var yr = document.getElementById('yr');
     if (yr) yr.textContent = today.getFullYear();
   })();
 
   /* ── JDR années depuis 2020 ── */
-  (function() {
-    const years = new Date().getFullYear() - 2020;
-    const el = document.getElementById('jdr-years');
+  (function () {
+    var years = new Date().getFullYear() - 2020;
+    var el = document.getElementById('jdr-years');
     if (el) el.textContent = years + ' ans';
   })();
 
   /* ── BTS badge auto après juillet 2026 ── */
   (function () {
-    const btsEnd = new Date(2026, 6, 1);
-    const today = new Date();
-    const entry = document.getElementById('bts-entry');
-    const dateEl = document.getElementById('bts-date');
+    var btsEnd = new Date(2026, 6, 1);
+    var today = new Date();
+    var entry = document.getElementById('bts-entry');
+    var dateEl = document.getElementById('bts-date');
     if (!dateEl) return;
     if (today < btsEnd) {
-      if (entry) entry.classList.add('current');
-      dateEl.innerHTML = '2024 – 2026 <span class="tl-badge green">En cours</span>';
+      if (entry) entry.classList.add('is-current');
+      dateEl.innerHTML = '2024 – 2026 <span class="badge ok">En cours</span>';
     } else {
-      dateEl.innerHTML = '2024 – 2026 <span class="tl-badge" style="background:#f0fdf4;border:1px solid #86efac;color:#15803d">✓ Obtenu</span>';
+      dateEl.innerHTML = '2024 – 2026 <span class="badge ok">✓ Obtenu</span>';
     }
   })();
 
-  /* ── Timeline visible par défaut + reveal au scroll ── */
-  const tliItems = document.querySelectorAll('.tli');
-  const observer = new IntersectionObserver(
-    function(entries) {
-      entries.forEach(function(e) {
-        if (e.isIntersecting) e.target.classList.add('vis');
+  /* ── Header : filet au scroll ── */
+  (function () {
+    var top = document.getElementById('top');
+    function onScroll() { top.classList.toggle('scrolled', window.scrollY > 8); }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+
+  /* ── Apparition au scroll (avec repli si l'observer ne se déclenche pas) ── */
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
       });
-    },
-    { threshold: 0.05 }
-  );
-  tliItems.forEach(function(el) {
-    el.classList.add('animate');
-    observer.observe(el);
-  });
-  // Fallback : tout afficher après 700ms si l'observer ne se déclenche pas
-  setTimeout(function() {
-    tliItems.forEach(function(el) { el.classList.add('vis'); });
-  }, 700);
+    }, { threshold: 0.06 });
+    items.forEach(function (el) { io.observe(el); });
+    setTimeout(function () { items.forEach(function (el) { el.classList.add('in'); }); }, 1500);
+  })();
 
   /* ── Lightbox photo ── */
-  var avWrap   = document.getElementById('avWrap');
-  var lightbox = document.getElementById('lightbox');
-  if (avWrap && lightbox) {
-    avWrap.addEventListener('click', function() { lightbox.classList.add('open'); });
-    lightbox.addEventListener('click', function() { lightbox.classList.remove('open'); });
-    document.addEventListener('keydown', function(e) {
-      if (e.key === 'Escape') lightbox.classList.remove('open');
-    });
-  }
+  (function () {
+    var wrap = document.getElementById('avWrap');
+    var box = document.getElementById('lightbox');
+    if (!wrap || !box) return;
+    var btn = wrap.querySelector('button');
+    function open() { box.classList.add('open'); }
+    function close() { box.classList.remove('open'); if (btn) btn.focus(); }
+    if (btn) btn.addEventListener('click', open);
+    box.addEventListener('click', close);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  })();
 </script>
 </body>
 </html>
