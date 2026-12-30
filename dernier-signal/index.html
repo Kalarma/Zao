@@ -1727,6 +1727,8 @@ body.k2-done .k2-c > * { aspect-ratio: auto !important; }
 .home .modes .opt { background: #101927; border: 1.5px solid #26344a; color: #b4c1d3; font-size: .86rem !important; line-height: 1.35; padding: 13px 14px !important; } .home .opt b { color: #f1f5fa; font-size: 1rem; margin-bottom: 3px; } .home .opt.on { border-color: #5fb2e6; background: #12263b; }
 .hm-2 .opt input { position: absolute; opacity: 0; pointer-events: none; } .hm-2 .opt:focus-within { outline: 2px solid #9fd2f3; outline-offset: 2px; }
 .home .opt.sw { align-items: center; justify-content: space-between; margin: 0 0 8px; } .home .opt.sw input { appearance: none; -webkit-appearance: none; width: 48px; height: 28px; margin: 0; border-radius: 14px; background: #33435a; position: relative; transition: background .15s; } .home .opt.sw input::after { content: ""; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: #fff; transition: transform .15s; } .home .opt.sw input:checked { background: #5fb2e6; } .home .opt.sw input:checked::after { transform: translateX(20px); }
+.hm-rec { display: block; margin-top: 7px; font-style: normal; font-weight: 700; color: #7cc4f0; line-height: 1.3; }
+.hm-nt { margin: 9px 2px 0; font-style: italic; font-size: .88rem; line-height: 1.4; color: #b4c1d3; }
 .hm-from { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; } .hm-from i { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: #1d4568; color: #d9ecfb; font: 600 1.2rem var(--sans); } .hm-from b { display: block; } .hm-from small { color: #93a1b5; }
 .hm-msg { margin: 0; font: 400 1.12rem/1.5 var(--dg); color: #eef3f9; }
 .home .intro-vol { margin: 0; padding: 0; border: 0; } body:has(.adm-pill) .hm-ft, body:has(.adm-pill) .hm-bt { margin-bottom: 30px; }
@@ -6352,7 +6354,7 @@ ${pistesHTML(R)}
   <div class="hm-ft"><button data-act="intro-stats" type="button">Parties enregistrées</button><button data-act="intro-go" data-v="3" type="button">Son et voix</button><span>v${esc(D.meta.version)}</span></div></div></section>
   <section class="hm hm1">${bk("Votre partie", 0)}<div class="hm-in">
   <fieldset class="modes"><legend>Où sont les pièces ?</legend><div class="hm-2">${op("mode", "physical", !vm, "Boîte physique", "Pièces imprimées, sur la table")}${op("mode", "virtual", vm, "Boîte virtuelle", "Pièces dans le téléphone")}</div></fieldset>
-  <fieldset class="modes"><legend>Difficulté</legend><div class="hm-2">${op("lvl", "normal", !ez, "Normal", "Batterie limitée, environ 1 h 30")}${op("lvl", "easy", ez, "Facile", "Téléphone branché, sans limite")}</div></fieldset>
+  <fieldset class="modes"><legend>Difficulté</legend><div class="hm-2">${op("lvl", "normal", !ez, "Normal", "Batterie limitée, environ 1 h 30<em class=\"hm-rec\">Le jeu est conçu pour ce mode</em>")}${op("lvl", "easy", ez, "Facile", "Sans limite de temps, moins d'événements")}</div><p class="hm-nt">En Normal, vous pouvez continuer l'enquête même une fois la batterie vidée.</p></fieldset>
   <fieldset class="modes"><legend>Options</legend>
   <label class="opt sw rec-opt pass-opt${P.passOn ? " on" : ""}"><span><b>Passe le téléphone</b>À 2 joueurs ou plus, il change de main régulièrement.</span><input type="checkbox" id="opt-pass" ${P.passOn ? "checked" : ""}></label>
   <label class="opt sw rec-opt${P.recOn ? " on" : ""}"><span><b>Enregistrer la partie</b>Vos actions sont notées pour les statistiques.</span><input type="checkbox" id="opt-rec" ${P.recOn ? "checked" : ""}></label>
